@@ -4,6 +4,8 @@
 
 > Frontend implementation of an online department store developed as a 3-person university group project.
 
+[Demo video](https://www.youtube.com/watch?v=s0nMpaUCarM)
+
 ## Overview
 
 The project aims to provide customers with a simple online shopping experience, including product browsing, searching, account management, and shopping cart functionality.
@@ -37,7 +39,3 @@ The project aims to provide customers with a simple online shopping experience, 
 ## Project Information
 
 This repository contains the frontend implementation that I contributed to as part of a university group project.
-
-## Demo Video
-
-https://www.youtube.com/watch?v=s0nMpaUCarM
