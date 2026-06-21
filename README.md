@@ -2,7 +2,7 @@
 
 <img width="2659" height="1486" alt="image" src="https://github.com/user-attachments/assets/014ed897-01a5-455d-8ea8-7cc1ca449fa6" />
 
-Frontend implementation of an online department store developed as a 3-person university group project.
+> Frontend implementation of an online department store developed as a 3-person university group project.
 
 ## Overview
 
